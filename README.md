@@ -1,16 +1,68 @@
-# React + Vite
+# Car API App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Prosta aplikacja webowa do zarządzania samochodami (lista, wyszukiwanie, dodawanie, usuwanie) zbudowana w React + Vite + Tailwind CSS.
 
-Currently, two official plugins are available:
+http://localhost:5005/api/cars
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Funkcje
 
-## React Compiler
+- Wyświetlanie listy samochodów w formie kart
+- Wyszukiwanie aut po marce i modelu
+- Dodawanie nowego samochodu przez formularz
+- Usuwanie samochodu z listy
+- Responsywny interfejs (mobile + desktop)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+- React 19
+- Vite
+- Tailwind CSS 4
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Wymagania
+
+- Node.js 18+ 
+- npm
+
+## Uruchomienie projektu
+
+### 1) Uruchom backend
+
+Backend jest w osobnym repozytorium. Sklonuj je i uruchom:
+
+```bash
+git clone https://github.com/DanielSikora/APICars
+cd APICars
+npm install
+npm run start
+```
+
+Po starcie backend powinien działać na porcie 5005.
+
+### 2) Uruchom frontend (ten projekt)
+
+W drugim terminalu:
+
+```bash
+cd car-api-app
+npm install
+npm run dev
+```
+
+Domyślnie frontend uruchomi się pod adresem podanym przez Vite (zwykle http://localhost:5173).
+
+## Struktura projektu
+
+```text
+src/
+	components/
+		CarCard.jsx
+		CarForm.jsx
+		CarList.jsx
+		Navbar.jsx
+	utils/
+		queryHelpers.js
+	App.jsx
+	main.jsx
+```
+## Autor
+Mateusz Ogonek
